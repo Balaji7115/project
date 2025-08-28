@@ -1,0 +1,6 @@
+OrderID,OrderDate,ShipMode,CustomerName,Segment,Country,City,State,Region,Category,SubCategory,Sales,Quantity,Discount,Profit
+CA-2017-152156,2017-11-08,Second Class,Claire Gute,Consumer,United States,Henderson,Kentucky,South,Furniture,Bookcases,261.96,2,0.0,41.9136
+CA-2017-152157,2017-11-08,Standard Class,Darrin Van Huff,Corporate,United States,Los Angeles,California,West,Office Supplies,Labels,14.62,2,0.0,6.8714
+US-2016-108504,2016-06-12,First Class,Sean Miller,Consumer,United States,Fort Lauderdale,Florida,South,Technology,Phones,911.424,6,0.2,90.582
+US-2016-108505,2016-10-11,Standard Class,Brooke Carpenter,Home Office,United States,Los Angeles,California,West,Furniture,Chairs,300.0,4,0.1,-12.0
+CA-2016-138688,2016-06-09,Standard Class,Christopher Martinez,Consumer,United States,Concord,North Carolina,South,Office Supplies,Storage,25.248,3,0.8,-14.6136
